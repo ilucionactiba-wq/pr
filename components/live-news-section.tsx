@@ -58,7 +58,7 @@ interface NewsResponse {
       <section className="mx-auto max-w-6xl px-4 py-8">
         <div className="flex items-center gap-4 mb-6">
           <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground">
-            Noticias en Vivo
+           
           </h2>
         </div>
         <div className="bg-muted/50 rounded-lg p-6 text-center">

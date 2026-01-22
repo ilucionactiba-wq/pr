@@ -384,10 +384,6 @@ Estados Unidos, España, Colombia, Brasil, Canadá y decenas de países más han
     excerpt: "Encuestas muestran que la mayoría de la población confía en que el país mejorará.",
     content: `Por primera vez en años, las encuestas muestran que la mayoría de los venezolanos son optimistas sobre el futuro de su país. La esperanza ha regresado a Venezuela.
 
-**Contexto para lectores internacionales:**
-
-Venezuela fue durante décadas un país receptor de inmigrantes, conocido por su prosperidad petrolera, democracia estable y calidad de vida. Españoles, italianos, portugueses, colombianos y personas de todo el mundo construyeron sus vidas allí. La transformación de ese país próspero en uno de los más pobres de la región, con la mayor crisis migratoria del hemisferio occidental, representa una de las tragedias más dolorosas de América Latina contemporánea. Para los venezolanos, recuperar su país significa no solo mejorar materialmente, sino restaurar la dignidad y el orgullo de una nación que lo tuvo todo.
-
 **Datos reveladores:**
 
 - 78% de los venezolanos cree que el país mejorará en los próximos 12 meses

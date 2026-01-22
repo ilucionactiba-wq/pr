@@ -2,7 +2,6 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { NewsCard } from "@/components/news-card"
 import { NewsListItem } from "@/components/news-list-item"
-import { LiveNewsSection } from "@/components/live-news-section"
 
 // Imágenes de Venezuela desde Unsplash
 const venezuelaImages = [
@@ -189,9 +188,6 @@ export default function HomePage() {
             ))}
           </div>
         </section>
-
-        {/* Live News from NewsAPI */}
-        <LiveNewsSection />
       </main>
 
       <Footer />

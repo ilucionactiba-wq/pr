@@ -9,11 +9,7 @@ interface NewsResponse {
   lastUpdated: string
 }
 
-export function LiveNewsSection() {
-  const [news, setNews] = useState<LiveNews[]>([])
-  const [lastUpdated, setLastUpdated] = useState<string>("")
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
+
 
   const fetchNews = async () => {
     setLoading(true)

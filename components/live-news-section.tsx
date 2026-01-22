@@ -17,8 +17,8 @@ interface NewsResponse {
 
     try {
       const response = await fetch("/api/noticias")
-      if (!response.ok) throw new Error("Error al cargar noticias")
-
+      if (!response.ok) throw new 
+      
       const data: NewsResponse = await response.json()
       setNews(data.noticias)
       setLastUpdated(data.lastUpdated)

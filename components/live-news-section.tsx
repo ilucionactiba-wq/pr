@@ -3,16 +3,6 @@
 import { useEffect, useState } from "react"
 import { ExternalLink, RefreshCw } from "lucide-react"
 
-interface LiveNews {
-  id: string
-  title: string
-  excerpt: string
-  date: string
-  source: string
-  imageUrl: string | null
-  originalUrl: string
-  category: string
-}
 
 interface NewsResponse {
   noticias: LiveNews[]

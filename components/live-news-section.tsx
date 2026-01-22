@@ -23,8 +23,7 @@ interface NewsResponse {
       setNews(data.noticias)
       setLastUpdated(data.lastUpdated)
     } catch (err) {
-      setError("No se pudieron cargar las noticias en vivo")
-      console.error(err)
+     
     } finally {
       setLoading(false)
     }

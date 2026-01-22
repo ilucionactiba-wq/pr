@@ -79,7 +79,7 @@ interface NewsResponse {
       <div className="flex items-center justify-between mb-6">
         <div className="flex items-center gap-4">
           <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground">
-            Noticias en Vivo
+          
           </h2>
           <span className="flex items-center gap-2 text-xs text-muted-foreground bg-muted px-3 py-1 rounded-full">
             <span className="h-2 w-2 bg-green-500 rounded-full animate-pulse" />
